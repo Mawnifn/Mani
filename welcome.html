@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خوش آمدید</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:tahoma;
+    background:linear-gradient(135deg,#22c55e,#06b6d4);
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#16a34a;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1 id="welcome"></h1>
+</div>
+
+<script>
+const name = localStorage.getItem("name");
+const family = localStorage.getItem("family");
+
+document.getElementById("welcome").innerText =
+"خوش آمدید " + name + " " + family;
+</script>
+
+</body>
+</html>
